@@ -1,0 +1,6 @@
+{
+  "title": "LandWatch",
+  "description": "Geospatial land monitoring platform comparing multi-temporal satellite scenes to flag vegetation loss, encroachment, and construction expansion.",
+  "live": "https://land-watch-sable.vercel.app",
+  "caseStudy": "https://github.com/yourvinii/Mini-hackathon"
+}

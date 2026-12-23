@@ -1,0 +1,6 @@
+{
+  "title": "PhishShield",
+  "description": "Explainable phishing awareness and triage tool with a pure TypeScript static analyzer, Next.js dashboard, Chrome extension, and Supabase RLS — no suspicious URL fetching.",
+  "live": "https://phish-shield-tech-stack-war.vercel.app",
+  "caseStudy": "https://github.com/yourvinii/PhishShield---TechStack-War-"
+}
