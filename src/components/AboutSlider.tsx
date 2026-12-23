@@ -16,7 +16,7 @@ const SLIDES: Slide[] = [
   { kind: 'img', src: me3, alt: 'Vinayak Majhi portrait', pos: '50% 25%', fit: 'cover' },
   { kind: 'teaser', lines: ['Want More', 'Glimpses??'] },
   { kind: 'video', src: clip1, pos: '54% 35%', maxSec: 6, playbackRate: 1 },
-  { kind: 'video', src: clip21, pos: 'center center', maxSec: 2, playbackRate: 0.5, vivid: true },
+  { kind: 'video', src: clip21, pos: 'center center', maxSec: 1.45, playbackRate: 0.5, vivid: true },
   { kind: 'teaser', lines: ['Okay Enough,', 'Back to Code.'] },
 ];
 
